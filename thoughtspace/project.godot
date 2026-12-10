@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Thoughtspace"
+run/main_scene="uid://d3iw7iojmr8m4"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -30,3 +31,4 @@ project/assembly_name="Thoughtspace"
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
