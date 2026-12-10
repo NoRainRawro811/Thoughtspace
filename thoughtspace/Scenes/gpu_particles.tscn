@@ -20,4 +20,5 @@ amount = 365
 sub_emitter = NodePath(".")
 lifetime = 60.0
 randomness = 1.0
+visibility_rect = Rect2(-100, -100, 9.223372e+18, 100000000000000)
 process_material = SubResource("ParticleProcessMaterial_h4t2p")
