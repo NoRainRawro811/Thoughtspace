@@ -10,8 +10,7 @@ scale = Vector2(100, 100)
 ignore_rotation = false
 zoom = Vector2(0.03, 0.03)
 limit_enabled = false
-drag_horizontal_enabled = true
-drag_vertical_enabled = true
+position_smoothing_speed = 90.0
 script = ExtResource("1_bo1nx")
 
 [node name="GPUParticles" parent="." unique_id=198820087 instance=ExtResource("1_jjgbg")]
