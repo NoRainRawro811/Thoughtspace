@@ -30,7 +30,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		targetZoom = targetZoom.clamp(Vector2(zoomMin,zoomMin), Vector2(zoomMax,zoomMax))
 		
 	elif event is InputEventMouseMotion and is_dragging:
-		# Divide by zoom so pan speed feels 1:1 at any zoom level 		
+		# Divide by zoom so pan speed feels 1:1 at any zoom level 
 		targetPosition -= event.relative / zoom
 
 func _process(delta: float) -> void:
